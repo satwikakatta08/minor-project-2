@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseX Smart Watch</title>
+    <meta
+      name="description"
+      content="A modern responsive product landing page for PulseX Smart Watch."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased">
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/80 border-b border-white/10">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
+        <a href="#home" class="text-2xl font-extrabold tracking-tight text-cyan-300">PulseX</a>
+        <div class="hidden gap-8 text-sm font-medium text-slate-200 md:flex">
+          <a class="hover:text-cyan-300" href="#features">Features</a>
+          <a class="hover:text-cyan-300" href="#showcase">Showcase</a>
+          <a class="hover:text-cyan-300" href="#contact">Contact</a>
+        </div>
+        <a
+          href="#buy"
+          class="rounded-full bg-cyan-400 px-5 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300"
+          >Buy Now</a
+        >
+      </nav>
+    </header>
+
+    <main id="home" class="overflow-hidden">
+      <section class="mx-auto grid min-h-[88vh] max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-[1.1fr_0.9fr] lg:px-8 lg:py-20">
+        <div class="space-y-8">
+          <p class="inline-flex rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm font-semibold text-cyan-200">New Release • Week 02 Minor Project</p>
+          <h1 class="max-w-xl text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Smart style. Powerful fitness. Built for every day.
+          </h1>
+          <p class="max-w-lg text-lg text-slate-300">
+            Meet the PulseX Smart Watch — a responsive product experience designed to showcase modern UI, flexible layouts, and elegant product storytelling.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#showcase" class="rounded-full bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-300">Explore Product</a>
+            <a href="#features" class="rounded-full border border-white/15 px-6 py-3 font-semibold text-slate-100 transition hover:border-cyan-400 hover:text-cyan-200">View Features</a>
+          </div>
+          <ul class="flex flex-wrap gap-4 text-sm text-slate-300">
+            <li>✓ 7-day battery</li>
+            <li>✓ Heart + sleep tracking</li>
+            <li>✓ IP68 water resistance</li>
+          </ul>
+        </div>
+
+        <div class="relative mx-auto flex w-full max-w-md items-center justify-center">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="watch-card rounded-[32px] border border-white/10 bg-white/10 p-5 shadow-2xl shadow-cyan-500/10 backdrop-blur-xl">
+            <div class="rounded-[28px] border border-white/10 bg-slate-900 p-6 text-white">
+              <p class="text-xs uppercase tracking-[0.35em] text-cyan-300">PulseX</p>
+              <h2 class="mt-2 text-2xl font-bold">Pro Edition</h2>
+              <p class="mt-2 text-sm text-slate-300">Advanced health insights and a streamlined design.</p>
+              <div class="mt-6 rounded-3xl bg-gradient-to-br from-cyan-400 via-sky-400 to-indigo-500 p-4 text-slate-950 shadow-lg shadow-cyan-500/20">
+                <div class="flex items-end justify-between">
+                  <div>
+                    <p class="text-xs uppercase tracking-[0.25em]">Heart rate</p>
+                    <p class="text-3xl font-black">72 bpm</p>
+                  </div>
+                  <span class="rounded-full bg-slate-950/10 px-3 py-1 text-xs font-semibold">Live</span>
+                </div>
+              </div>
+              <div class="mt-4 grid gap-3 sm:grid-cols-2">
+                <article class="rounded-2xl border border-white/10 bg-slate-800 p-4">
+                  <p class="text-xs uppercase tracking-[0.2em] text-slate-400">Steps</p>
+                  <p class="mt-1 text-xl font-bold">12,480</p>
+                </article>
+                <article class="rounded-2xl border border-white/10 bg-slate-800 p-4">
+                  <p class="text-xs uppercase tracking-[0.2em] text-slate-400">Sleep</p>
+                  <p class="mt-1 text-xl font-bold">7h 42m</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="mx-auto max-w-7xl px-6 py-6 lg:px-8">
+        <div class="mb-8 flex items-end justify-between gap-4">
+          <div>
+            <p class="text-sm uppercase tracking-[0.35em] text-cyan-300">Highlights</p>
+            <h2 class="mt-2 text-3xl font-bold text-white">Why this product stands out</h2>
+          </div>
+          <p class="max-w-xl text-slate-300">A clean, mobile-first layout built with Tailwind utilities and responsive CSS techniques for a polished landing page.</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <article class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/20 transition hover:-translate-y-1 hover:border-cyan-400/60 hover:bg-white/10">
+            <div class="mb-4 text-3xl text-cyan-300">⚡</div>
+            <h3 class="text-xl font-semibold text-white">Fast Performance</h3>
+            <p class="mt-2 text-slate-300">Smooth animations and a lightweight layout that works across all devices.</p>
+          </article>
+          <article class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/20 transition hover:-translate-y-1 hover:border-cyan-400/60 hover:bg-white/10">
+            <div class="mb-4 text-3xl text-cyan-300">📱</div>
+            <h3 class="text-xl font-semibold text-white">Responsive Design</h3>
+            <p class="mt-2 text-slate-300">Grid and Flexbox systems adjust perfectly for mobile, tablet, and desktop screens.</p>
+          </article>
+          <article class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/20 transition hover:-translate-y-1 hover:border-cyan-400/60 hover:bg-white/10">
+            <div class="mb-4 text-3xl text-cyan-300">🎨</div>
+            <h3 class="text-xl font-semibold text-white">Modern UI</h3>
+            <p class="mt-2 text-slate-300">Utility-first Tailwind styling gives the page a polished, professional feel.</p>
+          </article>
+          <article class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/20 transition hover:-translate-y-1 hover:border-cyan-400/60 hover:bg-white/10">
+            <div class="mb-4 text-3xl text-cyan-300">🧭</div>
+            <h3 class="text-xl font-semibold text-white">Clear Navigation</h3>
+            <p class="mt-2 text-slate-300">Easy-to-follow sections, real CTAs, and a focused product story that converts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="showcase" class="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+        <div class="grid gap-8 rounded-[32px] border border-white/10 bg-white/5 p-8 shadow-2xl shadow-cyan-500/5 lg:grid-cols-[0.9fr_1.1fr] lg:p-10">
+          <div>
+            <p class="text-sm uppercase tracking-[0.35em] text-cyan-300">Product Showcase</p>
+            <h2 class="mt-3 text-3xl font-bold text-white">A lifestyle companion that feels premium</h2>
+            <p class="mt-4 text-slate-300">The PulseX Smart Watch combines a bright AMOLED display, smart tracking, and an elegant silhouette that looks great on any wrist.</p>
+            <ul class="mt-6 space-y-3 text-slate-200">
+              <li>• Dual-band GPS and fitness tracking</li>
+              <li>• Personalized health insights</li>
+              <li>• Quick replies and music controls</li>
+            </ul>
+          </div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <article class="rounded-3xl border border-white/10 bg-slate-900 p-5">
+              <p class="text-sm text-cyan-200">Battery</p>
+              <p class="mt-2 text-3xl font-black text-white">7 days</p>
+            </article>
+            <article class="rounded-3xl border border-white/10 bg-slate-900 p-5">
+              <p class="text-sm text-cyan-200">Display</p>
+              <p class="mt-2 text-3xl font-black text-white">1.8 in</p>
+            </article>
+            <article class="rounded-3xl border border-white/10 bg-slate-900 p-5 md:col-span-2">
+              <p class="text-sm text-cyan-200">Why users love it</p>
+              <p class="mt-2 text-slate-300">Lightweight, accurate, and designed for workouts, travel, and everyday schedules.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="buy" class="mx-auto max-w-7xl px-6 pb-16 lg:px-8">
+        <div class="rounded-[32px] border border-cyan-400/30 bg-gradient-to-r from-cyan-400/10 via-slate-900 to-indigo-500/10 p-8 text-center shadow-2xl shadow-cyan-500/10 lg:p-10">
+          <p class="text-sm uppercase tracking-[0.35em] text-cyan-200">Ready to Launch</p>
+          <h2 class="mt-3 text-3xl font-bold text-white">Start your responsive product page today.</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-slate-300">This mini project demonstrates responsive web design, utility-based styling, and professional product presentation in one complete landing page.</p>
+          <a href="#home" class="mt-6 inline-flex rounded-full bg-cyan-400 px-6 py-3 font-semibold text-slate-950 hover:bg-cyan-300">Back to top</a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="border-t border-white/10 bg-slate-950/90">
+      <div class="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-6 text-sm text-slate-300 md:flex-row md:items-center md:justify-between lg:px-8">
+        <p>© 2026 PulseX. Minor Project 02 - Responsive Landing Page.</p>
+        <div class="flex gap-4">
+          <a class="hover:text-cyan-300" href="mailto:contact@pulsex.dev">Email</a>
+          <a class="hover:text-cyan-300" href="#home">Home</a>
+          <a class="hover:text-cyan-300" href="#features">Features</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

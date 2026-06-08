@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(56, 189, 248, 0.08), transparent 25%),
+    linear-gradient(180deg, #020617 0%, #0f172a 45%, #020617 100%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(60px);
+  opacity: 0.22;
+  animation: float 6s ease-in-out infinite;
+}
+
+.orb-one {
+  width: 160px;
+  height: 160px;
+  background: #22d3ee;
+  top: 10%;
+  right: 10%;
+}
+
+.orb-two {
+  width: 180px;
+  height: 180px;
+  background: #818cf8;
+  bottom: 6%;
+  left: 8%;
+  animation-delay: -3s;
+}
+
+.watch-card {
+  animation: rise 1.2s ease-out;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
